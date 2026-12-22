@@ -1,7 +1,8 @@
 # Selat Tenang Quant — inverse-vol majors basket, 60% gross, MPPM γ=10
 
 [![make.fun bounty](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/c/predicted-crypto-race-01)
-[![rank](https://make.fun/badge/predicted-crypto-race-01/Sidik9991/makefun-predicted-crypto-race-01/rank.svg)](https://make.fun/c/predicted-crypto-race-01)
+[![rank](https://make.fun/badge/predicted-crypto-race-01/Sidik9991/makefun-predicted-crypto-race-01/rank.svg)](https://make.fun/bounty/predicted-crypto-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/Sidik9991/makefun-predicted-crypto-race-01/reward.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Entry for the [make.fun](https://make.fun) bounty
